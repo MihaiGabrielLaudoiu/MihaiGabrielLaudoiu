@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Mihai Gabriel Laudoiu — Systems, Networks, Web Dev and Cybersecurity">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1017"/>
+      <stop offset="55%" stop-color="#111824"/>
+      <stop offset="100%" stop-color="#0d1520"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="220" rx="14" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#2dd4bf" opacity="0.11">
+    <text x="24" y="28">01001101 01101001 01101000 01100001 01101001   1010 0110 1100 0011   01010011 01001101 01010010   01000100 01000001 01010111</text>
+    <text x="24" y="48">11001010 00110101 10110100 01001011 10011100   0110 1001 0101 1010   01101110 01100101 01110100   01110011 01100101 01100011</text>
+    <text x="24" y="185">01110011 01111001 01110011 01110100 01100101   1001 0110 0011 1100   01110111 01100101 01100010   01100011 01111001 01100010</text>
+    <text x="24" y="204">10101010 01010101 11001100 00110011 01101001   0010 1101 0111 1000   01101000 01101111 01101101   01100101 01101100 01100001</text>
+  </g>
+  <circle cx="34" cy="24" r="4.5" fill="#475569"/>
+  <circle cx="50" cy="24" r="4.5" fill="#475569"/>
+  <circle cx="66" cy="24" r="4.5" fill="#475569"/>
+  <text x="86" y="28" font-family="ui-monospace, monospace" font-size="11.5" fill="#64748b">mihai@homelab:~ — hybrid-profile</text>
+  <text x="450" y="92" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="30" font-weight="700" fill="url(#accent)" letter-spacing="1.5">MIHAI GABRIEL LAUDOIU</text>
+  <text x="450" y="122" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#cbd5e1">[ Systems &amp; Networks (SMR) · Web Dev (DAW) · Cybersecurity ]</text>
+  <g font-family="ui-monospace, monospace" font-size="11.5" fill="#94a3b8">
+    <rect x="135" y="140" width="145" height="26" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="207" y="157" text-anchor="middle" fill="#7dd3fc">01 · Layer-1 to Root</text>
+    <rect x="296" y="140" width="150" height="26" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="371" y="157" text-anchor="middle" fill="#5eead4">10 · Full-Stack &amp; 3D</text>
+    <rect x="462" y="140" width="140" height="26" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="532" y="157" text-anchor="middle" fill="#93c5fd">11 · Self-Hosted AI</text>
+    <rect x="618" y="140" width="147" height="26" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="691" y="157" text-anchor="middle" fill="#a5f3fc">00 · Cyber (IFCT0216)</text>
+  </g>
+</svg>

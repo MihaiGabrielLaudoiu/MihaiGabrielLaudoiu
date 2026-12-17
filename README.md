@@ -1,65 +1,57 @@
-# Mihai Gabriel Laudoiu
-
 [English](README.md) | [Español](README.es.md)
 
-## Systems, Networking, Web Dev & Cybersecurity
+<p align="center">
+  <img src="assets/banner.svg" alt="Mihai Gabriel Laudoiu — Hybrid Systems, Networking, Web Dev & Cybersecurity" width="100%" />
+</p>
 
-I'm a **hybrid systems engineer** with experience spanning physical infrastructure, full-stack web development, and cybersecurity. Currently exploring the intersection of homelab technologies, self-hosted AI agents, and secure network architectures.
+```text
+┌─[ mihai@homelab ]─[ ~/profile ]
+└──$ cat /etc/hybrid-profile
+  01 · Systems & Networks (SMR)  ──▶ Physical cabling, switches, VLANs, Linux/Windows servers
+  10 · Web Development (DAW)     ──▶ Full-stack apps, Web Components, Three.js, Docker, CI
+  11 · Erasmus+ Turkey (Bursa)   ──▶ Networking, Robotics, CNC Machining/Laser & Metal 3D Print
+  00 · Cybersecurity (IFCT0216)  ──▶ Hardening, Auditing, Network Defense (repos coming soon)
+```
 
-### 🎯 Hybrid Profile (4 Pillars)
+---
 
-1. **SMR & Physical Infrastructure** (IES Gregorio Prieto, Valdepeñas)
-   - From crimping RJ45 cable and configuring switches to Linux servers, network services, and homelab deployments
-   - Local networks: VLANs, routing, DNS/DHCP/HTTP/SSH services
-   - Homelab: self-hosted Docker stacks, automated deployments, AI agent networks
+### `01` · Hybrid Background
 
-2. **DAW - IES Maestre de Calatrava** (Ciudad Real)
-   - Full-stack web development: HTML/CSS/JS, Web Components, Java/PHP/Node.js
-   - SQL databases and Docker deployment
-   - Projects: List-Save, homelab-agents-stack, webcomponents-3d-showcase
+- **SMR — Microcomputer Systems & Networks** (*IES Gregorio Prieto, Valdepeñas*):
+  Hands-on from **Layer 1 up to production services** — crimping structured cabling from scratch, configuring switches, patch panels, VLANs and routing, administering Linux & Windows Server, and deploying core network services (DNS, DHCP, SSH, HTTP/TLS, Docker homelab).
+- **Erasmus+ Mobility — Bursa, Turkey** (*IES Gregorio Prieto → Mehmet Kemal Coşkunöz Vocational and Technical High School*):
+  12-day international technical mobility under *"How Internet works"* (eTwinning / Erasmus+): physical cabling & network service labs (DHCP/DNS/routing on Raspberry Pi), **CNC machining**, **CNC laser**, **metal 3D printing**, **robotics automation**, and web programming.
+- **DAW — Web Application Development** (*IES Maestre de Calatrava, Ciudad Real*):
+  Full-stack web architecture, native **Web Components**, Java/Node.js/Python/PHP, relational databases, and containerized deployments. Collaborative class showcase: [`DAW-MaestreCalatrava`](https://github.com/DAW-MaestreCalatrava).
+- **Cybersecurity (In Progress · IFCT0216)**:
+  Currently focused on **IT Security Planning & Management (IFCT0216)**, network hardening, secret hygiene, and offensive/defensive labs (HTB/THM). *Dedicated cybersecurity repositories coming soon.*
 
-3. **Erasmus+ Turkey** (IES Gregorio Prieto, Valdepeñas → Bursa)
-   - International mobility with IES Gregorio Prieto (Valdepeñas)
-   - Technical teamwork and adaptation in international educational environments (Bursa, Turkey)
-   - Cross-cultural technical collaboration
-   - **Technical focus:** CNC mecanizado, CNC láser, impresión 3D metal, automatización con robótica
+---
 
-4. **Cybersecurity (IFCT0216)**
-   - Hardening, auditing, network security
-   - Coming soon: dedicated cybersecurity repositories
+### `10` · Featured Projects
 
-### 📁 Featured Projects
+| Project | Focus | Stack | Status |
+|---|---|---|---|
+| [**homelab-agents-stack**](https://github.com/MihaiGabrielLaudoiu/homelab-agents-stack) | Multi-agent Docker Compose ecosystem (Hermes bots, Graphiti Neo4j MCP, Control API, network-isolated sandboxes) | Docker, Python, Neo4j, FastAPI | Public (`MIT`) |
+| [**harness**](https://github.com/MihaiGabrielLaudoiu/harness) | Regression tests for AI agents' worldview — decisions-as-assertions, typed memory & scaffolding-creep alerts | Bash, CI, JSON/CLI | Public (`AGPL-3.0`) |
+| [**List-Save**](https://github.com/MihaiGabrielLaudoiu/List-Save) | Supermarket price comparator & smart shopping lists (showcase & visual walkthrough) | Node.js, MySQL, Redis, Docker | Showcase (`AGPL-3.0`) |
+| [**SysPortal**](https://github.com/MihaiGabrielLaudoiu/SysPortal) | Self-hosted server & container control dashboard | Python, FastAPI, Docker | Public (`AGPL-3.0`) |
+| [**webcomponents-3d-showcase**](https://github.com/MihaiGabrielLaudoiu/webcomponents-3d-showcase) | Interactive 3D Web Components showcase (inspired by [`DAW-MaestreCalatrava/WebComponents`](https://github.com/DAW-MaestreCalatrava/WebComponents)) | Native Web Components, Three.js | Public (`AGPL-3.0`) |
+| [**OrdenadorInteligente**](https://github.com/MihaiGabrielLaudoiu/OrdenadorInteligente) | Desktop assistant & TTS utility modernized with unit tests & CI | Java, Swing, TTS, JUnit 5 | Public (`GPL-3.0`) |
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| [homelab-agents-stack](https://github.com/MihaiGabrielLaudoiu/homelab-agents-stack) | Self-hosted multi-agent Docker Compose stack (Hermes, AgentCore, Graphiti MCP + Neo4j, Firefly III, n8n, OpenHands) | Docker, AI agents, Neo4j |
-| [List-Save](https://github.com/MihaiGabrielLaudoiu/List-Save) | Supermarket price comparator and shopping list management | PHP, SQL, JavaScript |
-| [harness](https://github.com/MihaiGabrielLaudoiu/harness) | Regression tests for AI agents' worldview — decisions-as-assertions, typed memory | Python, AI testing |
-| [SysPortal](https://github.com/MihaiGabrielLaudoiu/SysPortal) | System management portal (in development) | Node.js, React |
-| [OrdenadorInteligente](https://github.com/MihaiGabrielLaudoiu/OrdenadorInteligente) | Intelligent computer system prototype | Python, ML |
-| [webcomponents-3d-showcase](https://github.com/MihaiGabrielLaudoiu/webcomponents-3d-showcase) | Web Components 3D visualization showcase | Three.js, Web Components |
+---
 
-*More projects: check [gh repo list MihaiGabrielLaudoiu](https://github.com/gh repo list MihaiGabrielLaudoiu)*
+### `11` · Stack by Layer
 
-### 🛠 Tech Stack by Layers
+```text
+[ Layer 1-3 · Hardware & Net ]  Structured Cabling · Switches · VLANs · Routing · DNS/DHCP · WireGuard/Tailscale
+[ Systems & Containers       ]  Linux (Arch / Ubuntu Server) · Windows Server · Docker Compose · Systemd · Bash
+[ Web & Application Code     ]  JavaScript (Web Components, Three.js, Node.js) · Python (FastAPI) · Java · SQL
+[ Security & Operations      ]  Secret Hygiene · Firewall/iptables · Hardening · GitHub Actions CI · IFCT0216
+```
 
-| Layer | Technologies |
-|-------|-------------|
-| **Networking & Hardware** | RJ45 cableing, Switches, VLANs, Routing, Linux DNS/DHCP/HTTP/SSH, Homelab hardware |
-| **Systems & Infrastructure** | Linux (Ubuntu/Debian), Docker, Docker Compose, Self-hosted services, CI/CD basics |
-| **Web & Code** | HTML5/CSS3/JS, Vanilla JS, Web Components, React, Node.js, PHP, Python, SQL (MySQL/PostgreSQL) |
-| **Security** | Network hardening, Auditing principles, IFCT0216, OWASP fundamentals |
+---
 
-### 📊 GitHub Stats
-
-![GitHub Streak](https://github-reader.dev/streak/MihaiGabrielLaudoiu?color=00ff88&background=1a1a4e)
-
-[![Top Langs](https://github-reader.dev/top-langs/MihaiGabrielLaudoiu?color=00d4aa&background=1a1a4e&border=00ff88)](https://github.com/MihaiGabrielLaudoiu)
-
-### 📫 Connect
-
-- GitHub: [@MihaiGabrielLaudoiu](https://github.com/MihaiGabrielLaudoiu)
-- Blog: [mihai.laudoiu.com](https://mihai.laudoiu.com)
-- Location: Spain
-
-*Built with ❤️ using ASCII · Binary · 0 1 matrix theme*
+<p align="center">
+  <sub><code>01001101 01000111 01001100</code> · Built cleanly without exposing internal infrastructure · More security repos coming soon</sub>
+</p>
