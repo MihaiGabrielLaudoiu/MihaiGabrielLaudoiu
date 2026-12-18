@@ -114,8 +114,6 @@ Todos los proyectos corren en un **home lab servidor** (Ubuntu, 192.0.2.10, 50+ 
 
 ### 🔗 Contacto
 
-- **Email**: mihai@laudoiu.com
-- **Web**: [mihai.laudoiu.com](https://mihai.laudoiu.com)
 - **GitHub**: [@MihaiGabrielLaudoiu](https://github.com/MihaiGabrielLaudoiu)
 - **LinkedIn**: [linkedin.com/in/mihai-laudoiu](https://linkedin.com/in/mihai-laudoiu)
 
