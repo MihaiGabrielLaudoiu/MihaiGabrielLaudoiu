@@ -116,6 +116,7 @@ Todos los proyectos corren en un **home lab servidor** (Ubuntu, 192.0.2.10, 50+ 
 
 - **GitHub**: [@MihaiGabrielLaudoiu](https://github.com/MihaiGabrielLaudoiu)
 - **LinkedIn**: [linkedin.com/in/mihai-laudoiu](https://linkedin.com/in/mihai-laudoiu)
+- **Web**: [mihai.laudoiu.com](https://mihai.laudoiu.com)
 
 ---
 
