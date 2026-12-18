@@ -135,8 +135,8 @@ Los repos de documentación describen configuraciones reales que corren en un se
 
 - **Hardening de red**: Segmentación VLAN, reglas firewall, fail2ban, SSH solo claves, port knocking
 - **Higiene de secretos**: `.env` nunca commiteados, directorio `.secrets/` (600), GitHub secret scanning activo
-- **Supply chain**: Builds Docker multi-etapa, imágenes base pinned, generación SBOM, Dependabot
-- **Observabilidad**: Grafana + Prometheus, Sentry error tracking, Uptime Kuma, logging estructurado
+- **Supply chain**: Builds Docker multi-etapa, imágenes base pinned, Dependabot
+- **Observabilidad**: monitorización con Uptime Kuma, alertas push con ntfy, copias programadas con Duplicati
 - **Próximos repos**: Herramientas defensa de red, scripts hardening, automatización auditoría, writeups CTF
 
 ---

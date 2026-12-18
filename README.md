@@ -135,8 +135,8 @@ Documentation repos describe real configurations that run on a home lab server. 
 
 - **Network hardening**: VLAN segmentation, firewall rules, fail2ban, SSH key-only, port knocking
 - **Secret hygiene**: `.env` files never committed, `.secrets/` dir (600), GitHub secret scanning enabled
-- **Supply chain**: Multi-stage Docker builds, pinned base images, SBOM generation, Dependabot
-- **Observability**: Grafana + Prometheus, Sentry error tracking, Uptime Kuma, structured logging
+- **Supply chain**: Multi-stage Docker builds, pinned base images, Dependabot
+- **Observability**: Uptime Kuma monitoring, ntfy push alerts, Duplicati scheduled backups
 - **Upcoming repos**: Network defense tools, hardening scripts, audit automation, CTF writeups
 
 ---
