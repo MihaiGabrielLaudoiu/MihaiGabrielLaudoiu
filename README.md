@@ -32,7 +32,7 @@
 
 ### `10` · Featured Projects
 
-All projects run on a **home lab server** (Ubuntu, 192.168.0.250, 50+ Docker containers) and are documented with real screenshots, architecture diagrams, and AGPL-3.0 licensed code.
+All projects run on a **home lab server** (Ubuntu, 192.0.2.10, 50+ Docker containers) and are documented with real screenshots, architecture diagrams, and AGPL-3.0 licensed code.
 
 | Project | Type | Stack | Status | Links |
 |---------|------|-------|--------|-------|

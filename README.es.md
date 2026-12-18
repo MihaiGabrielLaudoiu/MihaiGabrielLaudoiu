@@ -32,7 +32,7 @@
 
 ### `10` · Proyectos Destacados
 
-Todos los proyectos corren en un **home lab servidor** (Ubuntu, 192.168.0.250, 50+ contenedores Docker) y están documentados con capturas reales, diagramas de arquitectura, y código bajo AGPL-3.0.
+Todos los proyectos corren en un **home lab servidor** (Ubuntu, 192.0.2.10, 50+ contenedores Docker) y están documentados con capturas reales, diagramas de arquitectura, y código bajo AGPL-3.0.
 
 | Proyecto | Tipo | Stack | Estado | Enlaces |
 |----------|------|-------|--------|---------|
