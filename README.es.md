@@ -32,19 +32,64 @@
 
 ### `10` · Proyectos Destacados
 
-Todos los proyectos corren en un **home lab servidor** (Ubuntu, 192.0.2.10, 50+ contenedores Docker) y están documentados con capturas reales, diagramas de arquitectura, y código bajo AGPL-3.0.
+Los repos de documentación describen configuraciones reales que corren en un servidor homelab. Los repos de código tienen su propia licencia, indicada en cada repo. Portfolio: [mihai.laudoiu.com](https://mihai.laudoiu.com)
 
-| Proyecto | Tipo | Stack | Estado | Enlaces |
-|----------|------|-------|--------|---------|
-| **[mihai-home](https://github.com/MihaiGabrielLaudoiu/mihai-home)** | Dashboard Homelab | Next.js 16, React 19, Tailwind 4, TypeScript, SWR, Docker | 🟢 Producción (puerto 3080) | [Código](https://github.com/MihaiGabrielLaudoiu/mihai-home) • [Capturas](https://github.com/MihaiGabrielLaudoiu/mihai-home/tree/main/docs/screenshots) |
-| **[SysPortal](https://github.com/MihaiGabrielLaudoiu/SysPortal)** | Monitor + Agente Sysadmin | FastAPI, HTMX, Tailwind, psutil, Docker, Python | 🟢 Producción (puerto 3010) | [Código](https://github.com/MihaiGabrielLaudoiu/SysPortal) • [Capturas](https://github.com/MihaiGabrielLaudoiu/SysPortal/tree/main/docs/screenshots) |
-| **[job-hunter](https://github.com/MihaiGabrielLaudoiu/job-hunter)** | Radar Empleo (Presentación) | Python, Click, Playwright, Anthropic, Rich | 📖 Solo presentación | [Repo](https://github.com/MihaiGabrielLaudoiu/job-hunter) • [Capturas](https://github.com/MihaiGabrielLaudoiu/job-hunter/tree/main/docs/screenshots) |
-| **[kaimancorp-docs](https://github.com/MihaiGabrielLaudoiu/kaimancorp-docs)** | Documentación ERP Industrial | Markdown, Mermaid, Schema Prisma, OpenAPI | 📖 Solo docs (ERP propietario) | [Repo](https://github.com/MihaiGabrielLaudoiu/kaimancorp-docs) |
-| **[homelab-agents-stack](https://github.com/MihaiGabrielLaudoiu/homelab-agents-stack)** | Stack Multi-Agente Docker | Docker Compose, Hermes, AgentCore, Graphiti, Neo4j, n8n, Firefly III | 🟢 Corriendo | [Repo](https://github.com/MihaiGabrielLaudoiu/homelab-agents-stack) |
-| **[free-ai-gateway](https://github.com/MihaiGabrielLaudoiu/free-ai-gateway)** | Gateway TTS/STT/OCR/Search | Python stdlib, OmniRoute, APIs free-tier | 🟢 Corriendo | [Repo](https://github.com/MihaiGabrielLaudoiu/free-ai-gateway) |
-| **[List-Save](https://github.com/MihaiGabrielLaudoiu/List-Save)** | Comparador Precios Supermercado | Presentación | 📖 Solo presentación | [Repo](https://github.com/MihaiGabrielLaudoiu/List-Save) |
-| **[webcomponents-3d-showcase](https://github.com/MihaiGabrielLaudoiu/webcomponents-3d-showcase)** | Three.js + Web Components | Three.js, Custom Elements, Shadow DOM | 🟢 Demo | [Repo](https://github.com/MihaiGabrielLaudoiu/webcomponents-3d-showcase) |
-| **[harness](https://github.com/MihaiGabrielLaudoiu/harness)** | Tests Regresión Agentes IA | TypeScript, decisions-as-assertions | 🟢 Activo | [Repo](https://github.com/MihaiGabrielLaudoiu/harness) |
+#### 🛡️ Ciberseguridad
+
+| Proyecto | Qué es | Stack | Estado |
+|----------|--------|-------|--------|
+| [homelab-docker-hardening](https://github.com/MihaiGabrielLaudoiu/homelab-docker-hardening) | Hardening Docker con mínimo privilegio: socket proxy, segmentación, política de secretos | Docker, Compose, docker-socket-proxy | 📖 Docs |
+| [bug-bounty-workflow](https://github.com/MihaiGabrielLaudoiu/bug-bounty-workflow) | Metodología de bug bounty con alcance primero y plantillas de informe | Plantillas Markdown | 📖 Docs |
+| [homelab-dns-network](https://github.com/MihaiGabrielLaudoiu/homelab-dns-network) | DNS y red: AdGuard Home, Cloudflare Tunnel, Tailscale, política de firewall | AdGuard Home, Cloudflare Tunnel, Tailscale | 📖 Docs |
+| [nextcloud-secure-homelab](https://github.com/MihaiGabrielLaudoiu/nextcloud-secure-homelab) | Nextcloud con imagen propia, DNS dividido y hardening | Nextcloud, MariaDB, Redis, Cloudflare Tunnel | 📖 Docs |
+
+#### 🖥️ Sistemas y Homelab
+
+| Proyecto | Qué es | Stack | Estado |
+|----------|--------|-------|--------|
+| [homelab-agents-stack](https://github.com/MihaiGabrielLaudoiu/homelab-agents-stack) | Stack Docker Compose multi-agente autoalojado | Docker Compose, Hermes, Graphiti, Neo4j, n8n | 🟢 Corriendo |
+| [homelab-ops-monitoring](https://github.com/MihaiGabrielLaudoiu/homelab-ops-monitoring) | Monitorización, backups con Duplicati, alertas ntfy, Watchtower | Uptime Kuma, Duplicati, ntfy, Watchtower | 📖 Docs |
+| [homelab-media-library](https://github.com/MihaiGabrielLaudoiu/homelab-media-library) | Biblioteca multimedia: cómics, manga, libros y música | Komga, Komf, Suwayomi, Navidrome | 📖 Docs |
+| [SysPortal](https://github.com/MihaiGabrielLaudoiu/SysPortal) | Dashboard FastAPI del servidor con agente sysadmin autónomo | FastAPI, HTMX, psutil, Docker | 🟢 Producción |
+| [mihai-home](https://github.com/MihaiGabrielLaudoiu/mihai-home) | Dashboard del homelab: contenedores, métricas y servicios por grupos | Next.js 16, React 19, Tailwind 4, TypeScript | 🟢 Producción |
+
+#### 🌐 Web
+
+| Proyecto | Qué es | Stack | Estado |
+|----------|--------|-------|--------|
+| [portfolio-docs](https://github.com/MihaiGabrielLaudoiu/portfolio-docs) | Portfolio personal autoalojado | Astro, Three.js, TypeScript | 📖 Docs |
+| [kaimancorp-docs](https://github.com/MihaiGabrielLaudoiu/kaimancorp-docs) | Docs públicas de una plataforma web corporativa y un ERP industrial | Node.js, Express, Three.js | 📖 Docs (código ERP propietario) |
+| [webcomponents-3d-showcase](https://github.com/MihaiGabrielLaudoiu/webcomponents-3d-showcase) | Web Components nativos integrados con Three.js | Web Components, Three.js | 🟢 Demo |
+| [lifeos-docs](https://github.com/MihaiGabrielLaudoiu/lifeos-docs) | Despliegue autoalojado de gestión de vida personal | Laravel, MySQL, Docker | 📖 Docs |
+| [List-Save](https://github.com/MihaiGabrielLaudoiu/List-Save) | Comparador de precios de supermercados y listas de compra (showcase) | Aplicación web | 📖 Presentación |
+
+#### 🤖 IA y Automatización
+
+| Proyecto | Qué es | Stack | Estado |
+|----------|--------|-------|--------|
+| [ai-council](https://github.com/MihaiGabrielLaudoiu/ai-council) | La misma pregunta a varios motores LLM, respuestas en paralelo | Shell, Ollama, OpenRouter | 🟢 Código |
+| [free-agents-bench](https://github.com/MihaiGabrielLaudoiu/free-agents-bench) | Benchmark de LLM y agentes de código de nivel gratuito | Python, OpenRouter | 🟢 Código |
+| [free-ai-gateway](https://github.com/MihaiGabrielLaudoiu/free-ai-gateway) | Gateway TTS, STT, OCR y búsqueda sobre APIs gratuitas | Python stdlib, OmniRoute | 🟢 Corriendo |
+| [harness](https://github.com/MihaiGabrielLaudoiu/harness) | Tests de regresión para el comportamiento de agentes IA: decisiones como aserciones | Shell | 🟢 Activo |
+| [job-hunter](https://github.com/MihaiGabrielLaudoiu/job-hunter) | Agregador de ofertas de empleo con filtros de perfil y puntuación de afinidad | Python, Click, Rich | 📖 Presentación |
+| [marcus-omarchy-docs](https://github.com/MihaiGabrielLaudoiu/marcus-omarchy-docs) | Decisiones de arquitectura y seguridad de Marcus, asistente de voz local | Markdown, Mermaid | 📖 Docs |
+| [open-design-docs](https://github.com/MihaiGabrielLaudoiu/open-design-docs) | Interfaz web autoalojada para el agente de código Kimi Code | Docker | 📖 Docs |
+| [finanzas-docs](https://github.com/MihaiGabrielLaudoiu/finanzas-docs) | Pipeline de automatización de finanzas personales (datos sintéticos) | Python, pandas, Firefly III | 📖 Docs |
+
+#### 🎮 Juegos y Creativo
+
+| Proyecto | Qué es | Stack | Estado |
+|----------|--------|-------|--------|
+| [tidebound](https://github.com/MihaiGabrielLaudoiu/tidebound) | Juego pirata multijugador con autoridad en el servidor | Luau, Rojo, Wally | 🟢 Código |
+| [survive-the-meme](https://github.com/MihaiGabrielLaudoiu/survive-the-meme) | Juego de fiesta multijugador por rondas | Luau | 🟢 Código |
+| [kimodo-r15-animations](https://github.com/MihaiGabrielLaudoiu/kimodo-r15-animations) | Pipeline de texto a animación para rigs R15 de Roblox | Python, Luau | 📖 Docs y scripts |
+| [orca-roblox-learning-mcp](https://github.com/MihaiGabrielLaudoiu/orca-roblox-learning-mcp) | Servidor MCP de solo lectura sobre un corpus de aprendizaje local | Python, FastMCP | 🟢 Código |
+
+#### 🔧 Herramientas
+
+| Proyecto | Qué es | Stack | Estado |
+|----------|--------|-------|--------|
+| [basstab](https://github.com/MihaiGabrielLaudoiu/basstab) | Del stem de bajo en WAV a una tablatura ASCII editable | Rust | 🧪 Prototipo |
 
 ---
 
@@ -97,14 +142,6 @@ Todos los proyectos corren en un **home lab servidor** (Ubuntu, 192.0.2.10, 50+ 
 ---
 
 ### 📸 Capturas (desde producción)
-
-| mihai-home Dashboard | SysPortal Métricas Sistema |
-|:--------------------:|:------------------------:|
-| ![mihai-home](https://raw.githubusercontent.com/MihaiGabrielLaudoiu/mihai-home/main/docs/screenshots/mihai-home-dashboard.png) | ![SysPortal](https://raw.githubusercontent.com/MihaiGabrielLaudoiu/SysPortal/main/docs/screenshots/sysportal-dashboard.png) |
-
-| SysPortal Servicios | SysPortal Red |
-|:------------------:|:-----------------:|
-| ![Servicios](https://raw.githubusercontent.com/MihaiGabrielLaudoiu/SysPortal/main/docs/screenshots/services.png) | ![Red](https://raw.githubusercontent.com/MihaiGabrielLaudoiu/SysPortal/main/docs/screenshots/network.png) |
 
 | Job Hunter Dashboard | Job Hunter Filtros |
 |:--------------------:|:------------------:|
