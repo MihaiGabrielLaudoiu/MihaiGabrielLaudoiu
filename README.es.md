@@ -12,7 +12,7 @@
   01 · Sistemas y Redes (SMR)    ──▶ Cableado físico, switches, VLANs, servidores Linux/Windows
   10 · Desarrollo Web (DAW)      ──▶ Apps full-stack, Web Components, Three.js, Docker, CI
   11 · Erasmus+ Turquía (Bursa)  ──▶ Redes, Robótica, CNC mecanizado/láser e impresión 3D metal
-  00 · Ciberseguridad (IFCT0216) ──▶ Hardening, auditoría y defensa de red (ver Proyectos Destacados)
+  00 · Seguridad Defensiva (SOC / blue team) ──▶ Hardening, detección y defensa de red (ver Proyectos Destacados)
 ```
 
 ---
@@ -26,7 +26,7 @@
 - **DAW — Desarrollo de Aplicaciones Web** (*IES Maestre de Calatrava, Ciudad Real*):
   Desarrollo web full-stack, **Web Components** nativos, Java/Node.js/Python/PHP, bases de datos SQL y despliegues con Docker. Referencia de proyectos de clase: [`DAW-MaestreCalatrava`](https://github.com/DAW-MaestreCalatrava).
 - **Ciberseguridad (En curso · IFCT0216)**:
-  Actualmente cursando *Planificación y Gestión de la Seguridad Informática (IFCT0216)*, enfocado en *hardening*, higiene de secretos, seguridad en red, y labs ofensivos/defensivos (HTB/THM). *Cuatro repositorios de ciberseguridad son públicos, ver Proyectos Destacados*.
+  Actualmente cursando *Planificación y Gestión de la Seguridad Informática (IFCT0216)*, enfocado en *hardening*, higiene de secretos, seguridad en red y monitorización del homelab. Orientado a un puesto **SOC / blue team**: rutas SOC de TryHackMe y CompTIA Security+ planificadas. *Cuatro repositorios de ciberseguridad son públicos, ver Proyectos Destacados*.
 
 ---
 
@@ -131,7 +131,7 @@ Los repos de documentación describen configuraciones reales que corren en un se
 
 ---
 
-### `00` · Enfoque Ciberseguridad (IFCT0216)
+### `00` · Enfoque Ciberseguridad (SOC / blue team)
 
 - **Hardening de red**: Segmentación VLAN, reglas firewall, fail2ban, SSH solo claves, port knocking
 - **Higiene de secretos**: `.env` nunca commiteados, directorio `.secrets/` (600), GitHub secret scanning activo
