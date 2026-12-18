@@ -12,7 +12,7 @@
   01 · Systems & Networks (SMR)  ──▶ Physical cabling, switches, VLANs, Linux/Windows servers
   10 · Web Development (DAW)     ──▶ Full-stack apps, Web Components, Three.js, Docker, CI
   11 · Erasmus+ Turkey (Bursa)   ──▶ Networking, Robotics, CNC Machining/Laser & Metal 3D Print
-  00 · Cybersecurity (IFCT0216)  ──▶ Hardening, Auditing, Network Defense (repos coming soon)
+  00 · Cybersecurity (IFCT0216)  ──▶ Hardening, Auditing, Network Defense (see Featured Projects)
 ```
 
 ---
@@ -26,7 +26,7 @@
 - **DAW — Web Application Development** (*IES Maestre de Calatrava, Ciudad Real*):
   Full-stack web architecture, native **Web Components**, Java/Node.js/Python/PHP, relational databases, and containerized deployments. Collaborative class showcase: [`DAW-MaestreCalatrava`](https://github.com/DAW-MaestreCalatrava).
 - **Cybersecurity (In Progress · IFCT0216)**:
-  Currently focused on **IT Security Planning & Management (IFCT0216)**, network hardening, secret hygiene, and offensive/defensive labs (HTB/THM). *Dedicated cybersecurity repositories coming soon*.
+  Currently focused on **IT Security Planning & Management (IFCT0216)**, network hardening, secret hygiene, and offensive/defensive labs (HTB/THM). *Four cybersecurity repositories are public, see Featured Projects*.
 
 ---
 
